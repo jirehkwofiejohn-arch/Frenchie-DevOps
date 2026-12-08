@@ -714,3 +714,214 @@ nav a.active {
     background: rgba(214, 180, 90, 0.08);
     color: var(--text);
 }
+
+.round-count {
+    color: var(--silver);
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.fixture-list {
+    display: grid;
+    gap: 22px;
+}
+
+.fixture-card {
+    background: var(--black);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 18px 12px;
+}
+
+.match-number {
+    color: var(--muted);
+    font-family: var(--display);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+.fixture-teams {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 86px minmax(0, 1fr);
+    align-items: stretch;
+    min-height: 66px;
+}
+
+.team {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding: 12px 20px;
+    color: var(--white);
+    font-family: var(--display);
+    font-size: clamp(18px, 2.5vw, 25px);
+    font-weight: 800;
+    line-height: 1.1;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.team-home {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.team-away {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.fixture-versus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--silver);
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.match-status {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 9px;
+}
+
+@media (max-width: 600px) {
+    .fixtures-main {
+        width: 92%;
+        padding: 42px 0 60px;
+    }
+
+    .fixtures-heading {
+        margin-bottom: 32px;
+    }
+
+    .round-section {
+        padding: 20px 12px;
+    }
+
+    .round-heading h2 {
+        font-size: 34px;
+    }
+
+    .round-count {
+        font-size: 14px;
+    }
+
+    .fixture-card {
+        padding: 12px 8px 10px;
+    }
+
+    .fixture-teams {
+        grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr);
+        min-height: 58px;
+    }
+
+    .team {
+        padding: 9px 7px;
+        font-size: clamp(15px, 4vw, 19px);
+    }
+
+    .fixture-versus {
+        font-size: 19px;
+    }
+}
+
+.panel-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--silver);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.panel-status i {
+    width: 8px;
+    height: 8px;
+    display: inline-block;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(214, 180, 90, 0.55);
+}
+
+
+.submission-note {
+    max-width: 820px;
+    margin: 22px auto 0;
+    padding: 16px 20px;
+    color: var(--muted);
+    background: rgba(255, 255, 255, 0.035);
+    border-left: 3px solid var(--gold);
+    font-size: 14px;
+}
+
+.submission-note strong {
+    color: var(--white);
+}
+.submit-btn {
+    display: inline-block;
+    margin: 25px 0 15px;
+    padding: 14px 30px;
+    background: var(--white);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--gold);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 760px) {
+    .submission-main {
+        width: 94%;
+        padding: 48px 0 60px;
+    }
+
+    .panel-topline {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 15px 17px;
+    }
+
+    .form-frame,
+    .form-frame iframe {
+        min-height: 1250px;
+        height: 1250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .submission-heading h1 {
+        font-size: 48px;
+    }
+
+    .form-frame,
+    .form-frame iframe {
+        min-height: 1400px;
+        height: 1400px;
+    }
+
+    .form-fallback {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
