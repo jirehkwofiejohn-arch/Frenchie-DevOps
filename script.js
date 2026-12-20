@@ -3,7 +3,7 @@
    ✏️ EDIT THIS: set your real kickoff date and time.
    Format: "YYYY-MM-DDTHH:MM:SS" (24-hour time)
    ========================================================= */
-const KICKOFF = new Date("2026-12-20T18:00:00");
+const KICKOFF = new Date("2026-12-24T09:00:00");
 
 const daysEl  = document.getElementById("cd-days");
 const hoursEl = document.getElementById("cd-hours");
@@ -38,22 +38,6 @@ updateCountdown();                           // run once straight away
 const timer = setInterval(updateCountdown, 1000); // then every second
 
 
-/* =========================================================
-   2. MUSIC BUTTON
-   ========================================================= */
-const song = document.getElementById("chlSong");
-const musicButton = document.getElementById("musicButton");
-
-musicButton.addEventListener("click", function () {
-    if (song.paused) {
-        song.play();
-        musicButton.textContent = "⏸ Stop CHL music";
-    } else {
-        song.pause();
-        song.currentTime = 0; // back to the start
-        musicButton.textContent = "▶ Play CHL music";
-    }
-});
 
 
 /* =========================================================
